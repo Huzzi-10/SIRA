@@ -1,0 +1,3442 @@
+[
+{
+"text": "پارکنگ میں جیسے ہی کسی بندے کی انٹری ہو مجھے واٹس ایپ پہ پیغام آنا چاہیے",
+"lang": "ur",
+"rule": {
+"event": "enter",
+"place": "parking",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 1
+},
+{
+"text": "yar dukan k andar agar kisi ka panga ho jaye na to mujhe pata lagna chahiye",
+"lang": "ro",
+"rule": {
+"event": "fight",
+"place": "shop",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 2
+},
+{
+"text": "peer wale din sham 6 baje k baad jo bhi gari lagaye siren baj jana chahiye",
+"lang": "ro",
+"rule": {
+"event": "vehicle",
+"place": null,
+"from": "18:00",
+"to": "06:00",
+"day": "monday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "siren"
+},
+"card": 3
+},
+{
+"text": "if you spot anybody between half past one and 3:30 am ring my phone, the watchman doesn't count",
+"lang": "en",
+"rule": {
+"event": "enter",
+"place": null,
+"from": "01:30",
+"to": "03:30",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "guard",
+"notify": "call"
+},
+"card": 4
+},
+{
+"text": "صبح پانچ سے چھ بجے کے دوران کوئی اپنا بیگ بھول کر چلا جائے تو خبر دینا",
+"lang": "ur",
+"rule": {
+"event": "bag_left",
+"place": null,
+"from": "05:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 5
+},
+{
+"text": "jab hum dukan band kar k chale jayen aur daftar me 6 se zyada bande nazar ayen to whatsapp pe message karna, guard ko na ginna",
+"lang": "ro",
+"rule": {
+"event": "crowd",
+"place": "office",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": 6,
+"except": "guard",
+"notify": "whatsapp"
+},
+"card": 6
+},
+{
+"text": "yaar aaj barish hogi kya",
+"lang": "ro",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 7
+},
+{
+"text": "office me kisi ka bag reh gaya ho to bata dena",
+"lang": "ro",
+"rule": {
+"event": "bag_left",
+"place": "office",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 8
+},
+{
+"text": "شام چار بجے سے لے کر رات کے چار بجے تک آٹھ سے زیادہ لوگ نہیں ہونے چاہئیں، ہو جائیں تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "crowd",
+"place": null,
+"from": "16:00",
+"to": "04:00",
+"day": null,
+"seconds": null,
+"more_than": 8,
+"except": null,
+"notify": null
+},
+"card": 9
+},
+{
+"text": "subha 5 se din k 3 baje tak daftar me 5 se zyada log na hon, delivery wale ko chor k, warna alert",
+"lang": "ro",
+"rule": {
+"event": "crowd",
+"place": "office",
+"from": "05:00",
+"to": "15:00",
+"day": null,
+"seconds": null,
+"more_than": 5,
+"except": "rider",
+"notify": null
+},
+"card": 10
+},
+{
+"text": "monday ko godam ki deewar koi tapne ki koshish kare to foran khabar do",
+"lang": "ro",
+"rule": {
+"event": "climb",
+"place": "warehouse",
+"from": null,
+"to": null,
+"day": "monday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 11
+},
+{
+"text": "can you put on some qawwali for me",
+"lang": "ro",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 12
+},
+{
+"text": "جمعرات والے دن گودام میں کوئی دنگا فساد ہو تو مجھے پتہ چل جائے",
+"lang": "ur",
+"rule": {
+"event": "fight",
+"place": "warehouse",
+"from": null,
+"to": null,
+"day": "thursday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 13
+},
+{
+"text": "raat do baje k baad seerhion me koi thela ya bag para mile to batana",
+"lang": "ro",
+"rule": {
+"event": "bag_left",
+"place": "stairs",
+"from": "02:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 14
+},
+{
+"text": "raat 11 se subah 4 tak agar koi bhi nazar aye whatsapp kr dena",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": null,
+"from": "23:00",
+"to": "04:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 15
+},
+{
+"text": "sham 6 k baad galle wale camere ko koi hath lagaye ya ulta kare to batao",
+"lang": "ro",
+"rule": {
+"event": "camera_blocked",
+"place": "counter",
+"from": "18:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 16
+},
+{
+"text": "رات ڈھائی بجے کے بعد دروازہ کھلا نظر آئے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "door_open",
+"place": null,
+"from": "02:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 17
+},
+{
+"text": "let me know when people get into a brawl at the gate",
+"lang": "en",
+"rule": {
+"event": "fight",
+"place": "gate",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 18
+},
+{
+"text": "godam me subah 4 se dopahar 12 k beech koi saman chor gaya ho to inform karna",
+"lang": "ro",
+"rule": {
+"event": "bag_left",
+"place": "warehouse",
+"from": "04:00",
+"to": "12:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 19
+},
+{
+"text": "budh ko din 1 baje se raat 2 baje tak store room me koi lawaris bag mile to alert dena",
+"lang": "ro",
+"rule": {
+"event": "bag_left",
+"place": "store_room",
+"from": "13:00",
+"to": "02:00",
+"day": "wednesday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 20
+},
+{
+"text": "دکان بند ہو اور سیڑھیوں پر کوئی پھسل جائے تو فوراً بتاؤ",
+"lang": "ur",
+"rule": {
+"event": "fall",
+"place": "stairs",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 21
+},
+{
+"text": "office me subah 3 se dopahar 3 bajay tak koi chakkar kha k gir pare to batana",
+"lang": "ro",
+"rule": {
+"event": "fall",
+"place": "office",
+"from": "03:00",
+"to": "15:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 22
+},
+{
+"text": "store me aag bharak uthe to usi waqt batana",
+"lang": "ro",
+"rule": {
+"event": "fire",
+"place": "store_room",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 23
+},
+{
+"text": "friday, after half past midnight, if anything is burning out in the street drop me a whatsapp",
+"lang": "en",
+"rule": {
+"event": "fire",
+"place": "street",
+"from": "00:30",
+"to": "06:00",
+"day": "friday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 24
+},
+{
+"text": "گودام کا دروازہ بیس منٹ سے زیادہ کھلا پڑا رہے تو یاد دلانا",
+"lang": "ur",
+"rule": {
+"event": "door_open",
+"place": "warehouse",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 1200,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 25
+},
+{
+"text": "peer ko sham 6 k baad gate k oopar se koi kood k aye to batao",
+"lang": "ro",
+"rule": {
+"event": "climb",
+"place": "gate",
+"from": "18:00",
+"to": "06:00",
+"day": "monday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 26
+},
+{
+"text": "raat 11 bajy k bad koi camera ka rukh mor de ya us pe kuch daal de to batana",
+"lang": "ro",
+"rule": {
+"event": "camera_blocked",
+"place": null,
+"from": "23:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 27
+},
+{
+"text": "dopahar derh se sarhe 4 k darmyan koi 15 second se zyada aik jagah tika rahe to mujhe phone lagao",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": null,
+"from": "13:30",
+"to": "16:30",
+"day": null,
+"seconds": 15,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 28
+},
+{
+"text": "رات ساڑھے دس کے بعد گودام میں کوئی گتھم گتھا ہو تو اطلاع دینا",
+"lang": "ur",
+"rule": {
+"event": "fight",
+"place": "warehouse",
+"from": "22:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 29
+},
+{
+"text": "mera electricity ka bill kitna aya hai",
+"lang": "ro",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 30
+},
+{
+"text": "kahin bhi mukke chalne lagen to whatsapp pe batana",
+"lang": "ro",
+"rule": {
+"event": "fight",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 31
+},
+{
+"text": "once we've shut for the day, warn me if over eight people are on the stairs, the guard is fine",
+"lang": "en",
+"rule": {
+"event": "crowd",
+"place": "stairs",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": 8,
+"except": "guard",
+"notify": null
+},
+"card": 32
+},
+{
+"text": "دفتر میں میرے ملازموں کے سوا کوئی آئے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "enter",
+"place": "office",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "staff",
+"notify": null
+},
+"card": 33
+},
+{
+"text": "raat 8 se 10 tak counter k samne koi gir para to mujhe phone karna",
+"lang": "ro",
+"rule": {
+"event": "fall",
+"place": "counter",
+"from": "20:00",
+"to": "22:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 34
+},
+{
+"text": "koi grahak counter pe aik ghante se zyada jama rahe to batana, mere larke hon to chalega",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "counter",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 3600,
+"more_than": null,
+"except": "staff",
+"notify": null
+},
+"card": 35
+},
+{
+"text": "shop band ho aur office me koi aadhe minute se zyada ruke to alert",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "office",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": 30,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 36
+},
+{
+"text": "دکان کے اندر دو سے زیادہ لوگ ہوں تو بتاؤ",
+"lang": "ur",
+"rule": {
+"event": "crowd",
+"place": "shop",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": 2,
+"except": null,
+"notify": null
+},
+"card": 37
+},
+{
+"text": "anybody other than my workers climbing onto the roof, let me know",
+"lang": "en",
+"rule": {
+"event": "climb",
+"place": "roof",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "staff",
+"notify": null
+},
+"card": 38
+},
+{
+"text": "subah 9 bajne se pehle koi kutta billi nazar aye to bata dena",
+"lang": "ro",
+"rule": {
+"event": "animal",
+"place": null,
+"from": "00:00",
+"to": "09:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 39
+},
+{
+"text": "raat k time godam me koi maar kutai ho rahi ho to batao",
+"lang": "ro",
+"rule": {
+"event": "fight",
+"place": "warehouse",
+"from": "22:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 40
+},
+{
+"text": "رائیڈر کے سوا کوئی بھی آئے تو مجھے بتا دینا",
+"lang": "ur",
+"rule": {
+"event": "enter",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "rider",
+"notify": null
+},
+"card": 41
+},
+{
+"text": "bahar gali me kahin aag lagi dikhe to foran batao",
+"lang": "ro",
+"rule": {
+"event": "fire",
+"place": "street",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 42
+},
+{
+"text": "dukan band hai to phir andar koi banda nahi hona chahiye, dikhe to batao",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": null,
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 43
+},
+{
+"text": "4 pm to 9 pm: if somebody who isn't staff has been sitting around for over two hours, set off the siren",
+"lang": "en",
+"rule": {
+"event": "loitering",
+"place": null,
+"from": "16:00",
+"to": "21:00",
+"day": null,
+"seconds": 7200,
+"more_than": null,
+"except": "staff",
+"notify": "siren"
+},
+"card": 44
+},
+{
+"text": "میرے کزن کامران کو دیکھتے ہی پہچان لینا",
+"lang": "ur",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 45
+},
+{
+"text": "dukan me koi 3 mint se zyada phirta rahe to batana, foodpanda wala ho to jane do",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "shop",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 180,
+"more_than": null,
+"except": "rider",
+"notify": null
+},
+"card": 46
+},
+{
+"text": "seerhion pe kisi ka bag para reh jaye to bta dena",
+"lang": "ro",
+"rule": {
+"event": "bag_left",
+"place": "stairs",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 47
+},
+{
+"text": "dukan band hone k bad gali me koi gari 2 mint se zyada khari rahe to call karna mujhe",
+"lang": "ro",
+"rule": {
+"event": "vehicle",
+"place": "street",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": 120,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 48
+},
+{
+"text": "رات کے وقت کوئی بھی نظر آئے تو واٹس ایپ کر دینا",
+"lang": "ur",
+"rule": {
+"event": "enter",
+"place": null,
+"from": "22:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 49
+},
+{
+"text": "itwar ko agar koi aa jaye to mujhe phone ghuma dena",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": null,
+"from": null,
+"to": null,
+"day": "sunday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 50
+},
+{
+"text": "sham 7 k baad chat pe koi charha hua dikhe matlab koi banda ho wahan to batana",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": "roof",
+"from": "19:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 51
+},
+{
+"text": "anyone around after 11:30 pm? whatsapp me straight away",
+"lang": "en",
+"rule": {
+"event": "enter",
+"place": null,
+"from": "23:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 52
+},
+{
+"text": "صبح ساڑھے پانچ سے شام چھ بجے تک چھت پر بیس سے زیادہ بندے چڑھ جائیں تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "crowd",
+"place": "roof",
+"from": "05:30",
+"to": "18:00",
+"day": null,
+"seconds": null,
+"more_than": 20,
+"except": null,
+"notify": null
+},
+"card": 53
+},
+{
+"text": "store room me guard k siwa kisi ka jana mana hai, koi jaye to batao",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": "store_room",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 54
+},
+{
+"text": "store wala camera koi chupane ki koshish kare to call kar dena",
+"lang": "ro",
+"rule": {
+"event": "camera_blocked",
+"place": "store_room",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 55
+},
+{
+"text": "subah 7 bajne se pehle koi gir para to whatsapp pe khabar karna",
+"lang": "ro",
+"rule": {
+"event": "fall",
+"place": null,
+"from": "00:00",
+"to": "07:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 56
+},
+{
+"text": "رات کو تین سے زیادہ بندے اکٹھے نظر آئیں تو بتاؤ",
+"lang": "ur",
+"rule": {
+"event": "crowd",
+"place": null,
+"from": "22:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": 3,
+"except": null,
+"notify": null
+},
+"card": 57
+},
+{
+"text": "tell me if a person is on the stairs for longer than ten seconds, skip the guard",
+"lang": "en",
+"rule": {
+"event": "loitering",
+"place": "stairs",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 10,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 58
+},
+{
+"text": "dukan band ho jaye uske baad gate pe koi 5 mint se zyada khara ho to batana",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "gate",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": 300,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 59
+},
+{
+"text": "sham sarhe saat k bad store me koi 20 minute se zyada guzare to batao",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "store_room",
+"from": "19:30",
+"to": "06:00",
+"day": null,
+"seconds": 1200,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 60
+},
+{
+"text": "جمعرات کو رات ساڑھے نو کے بعد گیٹ پانچ سیکنڈ سے زیادہ کھلا رہے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "door_open",
+"place": "gate",
+"from": "21:30",
+"to": "06:00",
+"day": "thursday",
+"seconds": 5,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 61
+},
+{
+"text": "jumme ko raat sarhe 9 k baad godaam me 7 se ziada log hon to inform kr dena",
+"lang": "ro",
+"rule": {
+"event": "crowd",
+"place": "warehouse",
+"from": "21:30",
+"to": "06:00",
+"day": "friday",
+"seconds": null,
+"more_than": 7,
+"except": null,
+"notify": null
+},
+"card": 62
+},
+{
+"text": "shutter down hone k baad andar larai ki awaz nahi balke larai nazar aye to batao",
+"lang": "ro",
+"rule": {
+"event": "fight",
+"place": null,
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 63
+},
+{
+"text": "keep an eye out for flames or smoke from 1 in the afternoon till 9 at night and tell me",
+"lang": "en",
+"rule": {
+"event": "fire",
+"place": null,
+"from": "13:00",
+"to": "21:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 64
+},
+{
+"text": "رات ایک بجے سے دن دو بجے تک گلی والے کیمرے کو کوئی ڈھانپ دے تو سائرن بجنا چاہیے",
+"lang": "ur",
+"rule": {
+"event": "camera_blocked",
+"place": "street",
+"from": "01:00",
+"to": "14:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "siren"
+},
+"card": 65
+},
+{
+"text": "sham 6 k baad koi bhi gari 10 second se zyada ruke to batana",
+"lang": "ro",
+"rule": {
+"event": "vehicle",
+"place": null,
+"from": "18:00",
+"to": "06:00",
+"day": null,
+"seconds": 10,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 66
+},
+{
+"text": "sham 7 se raat 12 tak gali wali deewar pe koi charhta dikhe to batao",
+"lang": "ro",
+"rule": {
+"event": "climb",
+"place": "street",
+"from": "19:00",
+"to": "00:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 67
+},
+{
+"text": "godam ka gate nahi darwaza, wo agar 2 mint se zyada khula ho to whatsapp karna",
+"lang": "ro",
+"rule": {
+"event": "door_open",
+"place": "warehouse",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 120,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 68
+},
+{
+"text": "گیٹ پر جب بھی کوئی آئے مجھے بتا دیا کرو",
+"lang": "ur",
+"rule": {
+"event": "enter",
+"place": "gate",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 69
+},
+{
+"text": "hafte wale din store room me koi apna bag bhool jaye to batana",
+"lang": "ro",
+"rule": {
+"event": "bag_left",
+"place": "store_room",
+"from": null,
+"to": null,
+"day": "saturday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 70
+},
+{
+"text": "seerhion me 3 minute se zyada koi baitha rahe to batao guard k ilawa",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "stairs",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 180,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 71
+},
+{
+"text": "tell me when a mob gathers in the street at night",
+"lang": "en",
+"rule": {
+"event": "crowd",
+"place": "street",
+"from": "22:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 72
+},
+{
+"text": "دفتر کا دروازہ کھلا رہ گیا ہو تو سائرن بجا دینا",
+"lang": "ur",
+"rule": {
+"event": "door_open",
+"place": "office",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "siren"
+},
+"card": 73
+},
+{
+"text": "subah 9 se pehle kahin se bhi dhuan nikle to batana",
+"lang": "ro",
+"rule": {
+"event": "fire",
+"place": null,
+"from": "00:00",
+"to": "09:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 74
+},
+{
+"text": "hafta aur itwar ko raat 2 k baad camera k sath koi cher char kare to batao",
+"lang": "ro",
+"rule": {
+"event": "camera_blocked",
+"place": null,
+"from": "02:00",
+"to": "06:00",
+"day": "weekend",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 75
+},
+{
+"text": "raat sarhe 10 k bad sarak pe koi gira hua mile to khabar karna",
+"lang": "ro",
+"rule": {
+"event": "fall",
+"place": "street",
+"from": "22:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 76
+},
+{
+"text": "صبح سات سے ساڑھے تین بجے تک گلی میں کوئی اپنا سامان چھوڑ جائے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "bag_left",
+"place": "street",
+"from": "07:00",
+"to": "15:30",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 77
+},
+{
+"text": "weekends before 7 am, if somebody has taken a fall let me know",
+"lang": "en",
+"rule": {
+"event": "fall",
+"place": null,
+"from": "00:00",
+"to": "07:00",
+"day": "weekend",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 78
+},
+{
+"text": "sham sarhe 6 k baad mere staff k ilawa koi deewar tapay to batao",
+"lang": "ro",
+"rule": {
+"event": "climb",
+"place": null,
+"from": "18:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "staff",
+"notify": null
+},
+"card": 79
+},
+{
+"text": "sham 6 se raat 3 tak koi apna thela wahin chor k nikal jaye to whatsapp kro",
+"lang": "ro",
+"rule": {
+"event": "bag_left",
+"place": null,
+"from": "18:00",
+"to": "03:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 80
+},
+{
+"text": "میری بیگم کو فون ملا دو",
+"lang": "ur",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 81
+},
+{
+"text": "dukan ka shutter 10 mint se zyada khula reh jaye to siren baja dena",
+"lang": "ro",
+"rule": {
+"event": "door_open",
+"place": "shop",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 600,
+"more_than": null,
+"except": null,
+"notify": "siren"
+},
+"card": 82
+},
+{
+"text": "din 11 se 1 baje tak koi fazool me khara ho to batana, guard ko chor k",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": null,
+"from": "11:00",
+"to": "13:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 83
+},
+{
+"text": "how much did we sell yesterday",
+"lang": "en",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 84
+},
+{
+"text": "رات ڈیڑھ بجے کے بعد گودام میں کوئی گھسے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "enter",
+"place": "warehouse",
+"from": "01:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 85
+},
+{
+"text": "monday ko raat 8 k baad koi diwar cross kare to whatsapp pe batao",
+"lang": "ro",
+"rule": {
+"event": "climb",
+"place": null,
+"from": "20:00",
+"to": "06:00",
+"day": "monday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 86
+},
+{
+"text": "dukan me koi lawaris thela para ho to alarm bajna chahiye",
+"lang": "ro",
+"rule": {
+"event": "bag_left",
+"place": "shop",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "siren"
+},
+"card": 87
+},
+{
+"text": "mere customers me se kaun sab se zyada paise wala hai ye batao",
+"lang": "ro",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 88
+},
+{
+"text": "رات کو کہیں آگ بھڑک اٹھے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "fire",
+"place": null,
+"from": "22:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 89
+},
+{
+"text": "koi 5 second se zyada ruk jaye to batao, bas chowkidar ko chor dena",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": 5,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 90
+},
+{
+"text": "gate pe raat sarhe 9 k baad 10 se upar log jama hon to batana",
+"lang": "ro",
+"rule": {
+"event": "crowd",
+"place": "gate",
+"from": "21:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": 10,
+"except": null,
+"notify": null
+},
+"card": 91
+},
+{
+"text": "friday 3 am to 1 pm, warn me about crowds, guards don't matter",
+"lang": "en",
+"rule": {
+"event": "crowd",
+"place": null,
+"from": "03:00",
+"to": "13:00",
+"day": "friday",
+"seconds": null,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 92
+},
+{
+"text": "بیس سے زیادہ لوگ اکٹھے ہو جائیں تو مجھے بتانا",
+"lang": "ur",
+"rule": {
+"event": "crowd",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": 20,
+"except": null,
+"notify": null
+},
+"card": 93
+},
+{
+"text": "raat derh baje k baad store me aag lag gayi to batana foran",
+"lang": "ro",
+"rule": {
+"event": "fire",
+"place": "store_room",
+"from": "01:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 94
+},
+{
+"text": "raat sarhe 12 k baad store room me koi packet para hua mile jis ka malik na ho to batao",
+"lang": "ro",
+"rule": {
+"event": "bag_left",
+"place": "store_room",
+"from": "00:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 95
+},
+{
+"text": "saturday ki raat ko chat se koi gir jaye ya chat pe gira ho to batana",
+"lang": "ro",
+"rule": {
+"event": "fall",
+"place": "roof",
+"from": "22:00",
+"to": "06:00",
+"day": "saturday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 96
+},
+{
+"text": "دن بارہ بجے سے رات نو بجے تک آگ یا دھواں دیکھو تو بتا دینا",
+"lang": "ur",
+"rule": {
+"event": "fire",
+"place": null,
+"from": "12:00",
+"to": "21:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 97
+},
+{
+"text": "if people are punching each other on the roof at night I want to know",
+"lang": "en",
+"rule": {
+"event": "fight",
+"place": "roof",
+"from": "22:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 98
+},
+{
+"text": "raat 9 k baad dukan me koi banda dikhai de to batana",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": "shop",
+"from": "21:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 99
+},
+{
+"text": "subah 3 se 7 baje k beech store me koi chuha billi ya koi janwar nikle to whatsapp karna",
+"lang": "ro",
+"rule": {
+"event": "animal",
+"place": "store_room",
+"from": "03:00",
+"to": "07:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 100
+},
+{
+"text": "رات نو بجے کے بعد گیٹ ایک گھنٹے سے زیادہ کھلا رہے تو بتا دینا",
+"lang": "ur",
+"rule": {
+"event": "door_open",
+"place": "gate",
+"from": "21:00",
+"to": "06:00",
+"day": null,
+"seconds": 3600,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 101
+},
+{
+"text": "raat 1 baje k baad gate k samne koi 20 second se zyada ruka to siren bajao",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "gate",
+"from": "01:00",
+"to": "06:00",
+"day": null,
+"seconds": 20,
+"more_than": null,
+"except": null,
+"notify": "siren"
+},
+"card": 102
+},
+{
+"text": "office wale camere pe koi tape laga de ya hath rakh de to whatsapp karna",
+"lang": "ro",
+"rule": {
+"event": "camera_blocked",
+"place": "office",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 103
+},
+{
+"text": "what's the time in Dubai right now",
+"lang": "en",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 104
+},
+{
+"text": "ہفتے اور اتوار کو گودام کی دیوار سے کوئی چڑھ کر آئے تو واٹس ایپ پر بتانا",
+"lang": "ur",
+"rule": {
+"event": "climb",
+"place": "warehouse",
+"from": null,
+"to": null,
+"day": "weekend",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 105
+},
+{
+"text": "gate pe aik se zyada bande hon to siren, lekin mere apne worker hon to nahi",
+"lang": "ro",
+"rule": {
+"event": "crowd",
+"place": "gate",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": 1,
+"except": "staff",
+"notify": "siren"
+},
+"card": 106
+},
+{
+"text": "jumerat ko koi gir gya to mujhe batana",
+"lang": "ro",
+"rule": {
+"event": "fall",
+"place": null,
+"from": null,
+"to": null,
+"day": "thursday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 107
+},
+{
+"text": "budh ki raat ko office me koi 2 minute se zyada bethe to batao guard ho to theek hai",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "office",
+"from": "22:00",
+"to": "06:00",
+"day": "wednesday",
+"seconds": 120,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 108
+},
+{
+"text": "رات بارہ بجے کے بعد کوئی بھی گاڑی آ کر کھڑی ہو جائے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "vehicle",
+"place": null,
+"from": "00:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 109
+},
+{
+"text": "subah 7 bajne se pehle godam me staff k siwa koi na aye, aye to batao",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": "warehouse",
+"from": "00:00",
+"to": "07:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "staff",
+"notify": null
+},
+"card": 110
+},
+{
+"text": "mangal ko shop band hone k bad chat pe koi gir jaye to batana",
+"lang": "ro",
+"rule": {
+"event": "fall",
+"place": "roof",
+"from": "closed",
+"to": null,
+"day": "tuesday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 111
+},
+{
+"text": "which of these boys is lying to me",
+"lang": "en",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 112
+},
+{
+"text": "گودام میں رات گیارہ کے بعد کوئی ایک گھنٹے سے زیادہ ٹھہرے تو کال کرنا، ڈیلیوری والے کو چھوڑ دینا",
+"lang": "ur",
+"rule": {
+"event": "loitering",
+"place": "warehouse",
+"from": "23:00",
+"to": "06:00",
+"day": null,
+"seconds": 3600,
+"more_than": null,
+"except": "rider",
+"notify": "call"
+},
+"card": 113
+},
+{
+"text": "raat 12 k baad gali me koi bhi guzre to batana siwaye chowkidar k",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": "street",
+"from": "00:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 114
+},
+{
+"text": "din 1 se raat 11 tak dukan ka darwaza khula mile to batana",
+"lang": "ro",
+"rule": {
+"event": "door_open",
+"place": "shop",
+"from": "13:00",
+"to": "23:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 115
+},
+{
+"text": "store room me kisi ne qadam rakha to mujhe batao",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": "store_room",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 116
+},
+{
+"text": "چھت پر کوئی پندرہ منٹ سے زیادہ بیٹھا رہے تو سائرن بجا دو",
+"lang": "ur",
+"rule": {
+"event": "loitering",
+"place": "roof",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 900,
+"more_than": null,
+"except": null,
+"notify": "siren"
+},
+"card": 117
+},
+{
+"text": "4 am to 5 pm, somebody not on my staff spending over fifteen seconds in the store room should set off the alarm",
+"lang": "en",
+"rule": {
+"event": "loitering",
+"place": "store_room",
+"from": "04:00",
+"to": "17:00",
+"day": null,
+"seconds": 15,
+"more_than": null,
+"except": "staff",
+"notify": "siren"
+},
+"card": 118
+},
+{
+"text": "hafte ko koi behosh ho k gir jaye to whatsapp karo",
+"lang": "ro",
+"rule": {
+"event": "fall",
+"place": null,
+"from": null,
+"to": null,
+"day": "saturday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 119
+},
+{
+"text": "cash counter ka camera koi hila de to whatsapp pe batana",
+"lang": "ro",
+"rule": {
+"event": "camera_blocked",
+"place": "counter",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 120
+},
+{
+"text": "شام ساڑھے سات کے بعد کوئی زمین پر گرا نظر آئے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "fall",
+"place": null,
+"from": "19:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 121
+},
+{
+"text": "subah 3 se 9 k darmyan chat pe koi charhne lage to phone karna",
+"lang": "ro",
+"rule": {
+"event": "climb",
+"place": "roof",
+"from": "03:00",
+"to": "09:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 122
+},
+{
+"text": "raat ko store room me koi 15 mint se zyada laga de to batao",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "store_room",
+"from": "22:00",
+"to": "06:00",
+"day": null,
+"seconds": 900,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 123
+},
+{
+"text": "let me know about any car standing at the gate",
+"lang": "en",
+"rule": {
+"event": "vehicle",
+"place": "gate",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 124
+},
+{
+"text": "گلی میں کوئی بندہ نظر آئے تو بتاؤ",
+"lang": "ur",
+"rule": {
+"event": "enter",
+"place": "street",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 125
+},
+{
+"text": "subah 7 se raat 8 tak gate pe 3 se zyada log na hon guard k ilawa, hon to batao",
+"lang": "ro",
+"rule": {
+"event": "crowd",
+"place": "gate",
+"from": "07:00",
+"to": "20:00",
+"day": null,
+"seconds": null,
+"more_than": 3,
+"except": "guard",
+"notify": null
+},
+"card": 126
+},
+{
+"text": "dukan band karne k baad agar darwaza khula reh gaya ho to siren bajana",
+"lang": "ro",
+"rule": {
+"event": "door_open",
+"place": "shop",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "siren"
+},
+"card": 127
+},
+{
+"text": "11 baje raat k baad koi bhi banda dikhe batana hai mujhe",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": null,
+"from": "23:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 128
+},
+{
+"text": "گودام میں پانچ سے زیادہ بندے ایک ساتھ ہوں تو بتا دینا",
+"lang": "ur",
+"rule": {
+"event": "crowd",
+"place": "warehouse",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": 5,
+"except": null,
+"notify": null
+},
+"card": 129
+},
+{
+"text": "koi camera kharab karne ki koshish kare to whatsapp",
+"lang": "ro",
+"rule": {
+"event": "camera_blocked",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 130
+},
+{
+"text": "sunday subah 10 se pehle godam ki deewar koi phalange to batao",
+"lang": "ro",
+"rule": {
+"event": "climb",
+"place": "warehouse",
+"from": "00:00",
+"to": "10:00",
+"day": "sunday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 131
+},
+{
+"text": "past 10:30 pm there shouldn't be more than twenty people in the office, tell me if there are",
+"lang": "en",
+"rule": {
+"event": "crowd",
+"place": "office",
+"from": "22:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": 20,
+"except": null,
+"notify": null
+},
+"card": 132
+},
+{
+"text": "پاکستان کا میچ کب ہے",
+"lang": "ur",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 133
+},
+{
+"text": "raat ko parking me 6 se zyada larke jama ho jaen to batana",
+"lang": "ro",
+"rule": {
+"event": "crowd",
+"place": "parking",
+"from": "22:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": 6,
+"except": null,
+"notify": null
+},
+"card": 134
+},
+{
+"text": "mangal wale din gali me koi jhagra shuru ho to batao",
+"lang": "ro",
+"rule": {
+"event": "fight",
+"place": "street",
+"from": null,
+"to": null,
+"day": "tuesday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 135
+},
+{
+"text": "raat sarhe nau k baad godam me kisi ka saman para mile bina bande k to call karo",
+"lang": "ro",
+"rule": {
+"event": "bag_left",
+"place": "warehouse",
+"from": "21:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 136
+},
+{
+"text": "رات ساڑھے گیارہ سے دن ساڑھے گیارہ تک اسٹور روم میں بارہ سے زیادہ لوگ ہوں تو بتاؤ",
+"lang": "ur",
+"rule": {
+"event": "crowd",
+"place": "store_room",
+"from": "23:30",
+"to": "11:30",
+"day": null,
+"seconds": null,
+"more_than": 12,
+"except": null,
+"notify": null
+},
+"card": 137
+},
+{
+"text": "midnight to 5 am, if anyone apart from the guard is up on the roof for more than an hour blow the siren",
+"lang": "en",
+"rule": {
+"event": "loitering",
+"place": "roof",
+"from": "00:00",
+"to": "05:00",
+"day": null,
+"seconds": 3600,
+"more_than": null,
+"except": "guard",
+"notify": "siren"
+},
+"card": 138
+},
+{
+"text": "koi aik hi jagah 5 mint se zyada ruka rahe to siren baja dena",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": 300,
+"more_than": null,
+"except": null,
+"notify": "siren"
+},
+"card": 139
+},
+{
+"text": "daftar me koi gir jaye to batana yar",
+"lang": "ro",
+"rule": {
+"event": "fall",
+"place": "office",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 140
+},
+{
+"text": "اتوار کو جب دکان بند ہو سیڑھیوں پر کوئی کتا بلی آئے تو الارم بجا دینا",
+"lang": "ur",
+"rule": {
+"event": "animal",
+"place": "stairs",
+"from": "closed",
+"to": null,
+"day": "sunday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "siren"
+},
+"card": 141
+},
+{
+"text": "raat 10:30 k bad godam me koi 5 minute se upar ruke, apna staff na ho, to batao",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "warehouse",
+"from": "22:30",
+"to": "06:00",
+"day": null,
+"seconds": 300,
+"more_than": null,
+"except": "staff",
+"notify": null
+},
+"card": 142
+},
+{
+"text": "ye jo larka khara hai is ka naam kya hai",
+"lang": "ro",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 143
+},
+{
+"text": "shop's shut and there's a scuffle at the counter? tell me",
+"lang": "en",
+"rule": {
+"event": "fight",
+"place": "counter",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 144
+},
+{
+"text": "بدھ کو گارڈ کے سوا گودام میں کوئی جائے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "enter",
+"place": "warehouse",
+"from": null,
+"to": null,
+"day": "wednesday",
+"seconds": null,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 145
+},
+{
+"text": "dopahar 2 se raat 9 tak gali me koi 20 sec se zyada khara ho aur mera staff na ho to batana",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "street",
+"from": "14:00",
+"to": "21:00",
+"day": null,
+"seconds": 20,
+"more_than": null,
+"except": "staff",
+"notify": null
+},
+"card": 146
+},
+{
+"text": "jumerat ko chat pe koi deewar se charh k aye to batao",
+"lang": "ro",
+"rule": {
+"event": "climb",
+"place": "roof",
+"from": null,
+"to": null,
+"day": "thursday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 147
+},
+{
+"text": "chat pe chowkidar k siwa koi gaya to khabar karo",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": "roof",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 148
+},
+{
+"text": "رات ساڑھے دس بجے کے بعد گودام کی دیوار پر گارڈ کے علاوہ کوئی چڑھے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "climb",
+"place": "warehouse",
+"from": "22:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 149
+},
+{
+"text": "dukan wale camere k aage koi kuch rakh de to batana",
+"lang": "ro",
+"rule": {
+"event": "camera_blocked",
+"place": "shop",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 150
+},
+{
+"text": "gate ka camera koi ghumaye ya dhanpe to batao",
+"lang": "ro",
+"rule": {
+"event": "camera_blocked",
+"place": "gate",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 151
+},
+{
+"text": "from eight in the morning till noon, whatsapp me if the car park has more than 15 people",
+"lang": "en",
+"rule": {
+"event": "crowd",
+"place": "parking",
+"from": "08:00",
+"to": "12:00",
+"day": null,
+"seconds": null,
+"more_than": 15,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 152
+},
+{
+"text": "رات ساڑھے دس کے بعد کوئی آیا تو سائرن بجا دینا",
+"lang": "ur",
+"rule": {
+"event": "enter",
+"place": null,
+"from": "22:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "siren"
+},
+"card": 153
+},
+{
+"text": "budh ko chat pe larke larne lagen to batana",
+"lang": "ro",
+"rule": {
+"event": "fight",
+"place": "roof",
+"from": null,
+"to": null,
+"day": "wednesday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 154
+},
+{
+"text": "sham 7 bje k baad godam me guard k ilawa 7 se zyada bande hon to batao",
+"lang": "ro",
+"rule": {
+"event": "crowd",
+"place": "warehouse",
+"from": "19:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": 7,
+"except": "guard",
+"notify": null
+},
+"card": 155
+},
+{
+"text": "aik waqt me 12 se zyada log nazar aen to batana",
+"lang": "ro",
+"rule": {
+"event": "crowd",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": 12,
+"except": null,
+"notify": null
+},
+"card": 156
+},
+{
+"text": "پیر کے دن دروازہ کھلا نہیں رہنا چاہیے، رہے تو بتاؤ",
+"lang": "ur",
+"rule": {
+"event": "door_open",
+"place": null,
+"from": null,
+"to": null,
+"day": "monday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 157
+},
+{
+"text": "warehouse wall, after 7:30 in the evening: if anyone but my staff goes over it, alert me",
+"lang": "en",
+"rule": {
+"event": "climb",
+"place": "warehouse",
+"from": "19:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "staff",
+"notify": null
+},
+"card": 158
+},
+{
+"text": "raat 11 k baad koi kisi se uljhe ya hath uthaye to batana",
+"lang": "ro",
+"rule": {
+"event": "fight",
+"place": null,
+"from": "23:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 159
+},
+{
+"text": "raat ko parking me kutte ghoom rahe hon to batao",
+"lang": "ro",
+"rule": {
+"event": "animal",
+"place": "parking",
+"from": "22:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 160
+},
+{
+"text": "رات بارہ کے بعد کوئی دیوار پھاندے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "climb",
+"place": null,
+"from": "00:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 161
+},
+{
+"text": "koi bhi gari derh mint se zyada khari rahe to whatsapp kar dena",
+"lang": "ro",
+"rule": {
+"event": "vehicle",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": 90,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 162
+},
+{
+"text": "gali me koi 1 mint se zyada khara rahe to batana mere mulazim k ilawa",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "street",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 60,
+"more_than": null,
+"except": "staff",
+"notify": null
+},
+"card": 163
+},
+{
+"text": "on tuesdays tell me whenever somebody other than an employee walks in",
+"lang": "en",
+"rule": {
+"event": "enter",
+"place": null,
+"from": null,
+"to": null,
+"day": "tuesday",
+"seconds": null,
+"more_than": null,
+"except": "staff",
+"notify": null
+},
+"card": 164
+},
+{
+"text": "شام ساڑھے سات کے بعد دکان کا شٹر بیس منٹ سے زیادہ کھلا ہو تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "door_open",
+"place": "shop",
+"from": "19:30",
+"to": "06:00",
+"day": null,
+"seconds": 1200,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 165
+},
+{
+"text": "raat 12 k baad parking me koi 5 mint se zyada ruke to batao, rider ho to khair hai",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "parking",
+"from": "00:00",
+"to": "06:00",
+"day": null,
+"seconds": 300,
+"more_than": null,
+"except": "rider",
+"notify": null
+},
+"card": 166
+},
+{
+"text": "chat pe koi bandar ya billi waghaira aye to batana",
+"lang": "ro",
+"rule": {
+"event": "animal",
+"place": "roof",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 167
+},
+{
+"text": "parking me jo gari 5 minute se zyada lagi rahe uska batao",
+"lang": "ro",
+"rule": {
+"event": "vehicle",
+"place": "parking",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 300,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 168
+},
+{
+"text": "صبح آٹھ بجے سے پہلے اسٹور روم میں کوئی بیگ پڑا ملے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "bag_left",
+"place": "store_room",
+"from": "00:00",
+"to": "08:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 169
+},
+{
+"text": "dukan band ho aur andar aag lag jaye to foran batana",
+"lang": "ro",
+"rule": {
+"event": "fire",
+"place": null,
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 170
+},
+{
+"text": "raat derh k bad koi bohat der tak mandlata rahe to batao",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": null,
+"from": "01:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 171
+},
+{
+"text": "turn the volume down please",
+"lang": "en",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 172
+},
+{
+"text": "ایک سے زیادہ بندے ہوں تو مجھے بتانا",
+"lang": "ur",
+"rule": {
+"event": "crowd",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": 1,
+"except": null,
+"notify": null
+},
+"card": 173
+},
+{
+"text": "raat ko daftar me koi billi ghuse to bata dena",
+"lang": "ro",
+"rule": {
+"event": "animal",
+"place": "office",
+"from": "22:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 174
+},
+{
+"text": "din sarhe 12 se raat 12 tak koi janwar dikhe to batana",
+"lang": "ro",
+"rule": {
+"event": "animal",
+"place": null,
+"from": "12:30",
+"to": "00:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 175
+},
+{
+"text": "sham sarhe 6 k baad counter k pas se dhuan uthe to batao",
+"lang": "ro",
+"rule": {
+"event": "fire",
+"place": "counter",
+"from": "18:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 176
+},
+{
+"text": "رات کو پارکنگ میں کوئی گاڑی لگا کر جائے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "vehicle",
+"place": "parking",
+"from": "22:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 177
+},
+{
+"text": "give me a ring if a vehicle pulls up and parks",
+"lang": "en",
+"rule": {
+"event": "vehicle",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 178
+},
+{
+"text": "raat sarhe 9 k baad galle k qareeb aag lage to batana",
+"lang": "ro",
+"rule": {
+"event": "fire",
+"place": "counter",
+"from": "21:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 179
+},
+{
+"text": "jumme k din seerhion pe staff k ilawa koi aye to batao",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": "stairs",
+"from": null,
+"to": null,
+"day": "friday",
+"seconds": null,
+"more_than": null,
+"except": "staff",
+"notify": null
+},
+"card": 180
+},
+{
+"text": "دکان بند ہونے کے بعد سیڑھیوں والا کیمرا کوئی چھپا دے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "camera_blocked",
+"place": "stairs",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 181
+},
+{
+"text": "jumay ko dukan band ho aur seerhion ka camera koi dhanp de to batao",
+"lang": "ro",
+"rule": {
+"event": "camera_blocked",
+"place": "stairs",
+"from": "closed",
+"to": null,
+"day": "friday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 182
+},
+{
+"text": "raat barah k baad gate pe koi aye to whatsapp kar dena, chowkidar ka na batana",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": "gate",
+"from": "00:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": "guard",
+"notify": "whatsapp"
+},
+"card": 183
+},
+{
+"text": "sundays, if anybody trips and goes down, phone me",
+"lang": "en",
+"rule": {
+"event": "fall",
+"place": null,
+"from": null,
+"to": null,
+"day": "sunday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 184
+},
+{
+"text": "صبح ساڑھے سات سے رات ساڑھے آٹھ تک کوئی بکری یا کتا آئے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "animal",
+"place": null,
+"from": "07:30",
+"to": "20:30",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 185
+},
+{
+"text": "gali me 15 mint se zyada koi gari lagi rahe to mujhe call karna",
+"lang": "ro",
+"rule": {
+"event": "vehicle",
+"place": "street",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 900,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 186
+},
+{
+"text": "dukan band hone k baad seerhion pe koi janwar aa jaye to batana",
+"lang": "ro",
+"rule": {
+"event": "animal",
+"place": "stairs",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 187
+},
+{
+"text": "band hone k baad parking me hatha pai ho to phone karo mujhe",
+"lang": "ro",
+"rule": {
+"event": "fight",
+"place": "parking",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 188
+},
+{
+"text": "کوئی گاڑی آدھے گھنٹے سے زیادہ کھڑی رہے تو بتا دینا",
+"lang": "ur",
+"rule": {
+"event": "vehicle",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": 1800,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 189
+},
+{
+"text": "sham 4 se 7 k darmyan koi kutta waghaira aye to batao",
+"lang": "ro",
+"rule": {
+"event": "animal",
+"place": null,
+"from": "16:00",
+"to": "19:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 190
+},
+{
+"text": "saturday ko sham sarhe 6 k baad guard k ilawa koi chat pe charhe to batana",
+"lang": "ro",
+"rule": {
+"event": "climb",
+"place": "roof",
+"from": "18:30",
+"to": "06:00",
+"day": "saturday",
+"seconds": null,
+"more_than": null,
+"except": "guard",
+"notify": null
+},
+"card": 191
+},
+{
+"text": "tell me what that lady is thinking about our prices",
+"lang": "en",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 192
+},
+{
+"text": "رات ساڑھے نو کے بعد گیٹ کے آگے کوئی گاڑی تین منٹ سے زیادہ رکے تو بتاؤ",
+"lang": "ur",
+"rule": {
+"event": "vehicle",
+"place": "gate",
+"from": "21:30",
+"to": "06:00",
+"day": null,
+"seconds": 180,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 193
+},
+{
+"text": "friday ko din 1 se raat 11 tak camera k samne koi rukawat a jaye to batana",
+"lang": "ro",
+"rule": {
+"event": "camera_blocked",
+"place": null,
+"from": "13:00",
+"to": "23:00",
+"day": "friday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 194
+},
+{
+"text": "hafte ko sham 4 se raat derh baje tak seerhion pe aag ya dhuan ho to batao",
+"lang": "ro",
+"rule": {
+"event": "fire",
+"place": "stairs",
+"from": "16:00",
+"to": "01:30",
+"day": "saturday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 195
+},
+{
+"text": "raat 8 se subah 5 tak parking me 10 mint se zyada koi gari khari na ho, ho to batana",
+"lang": "ro",
+"rule": {
+"event": "vehicle",
+"place": "parking",
+"from": "20:00",
+"to": "05:00",
+"day": null,
+"seconds": 600,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 196
+},
+{
+"text": "دکان کی صفائی کب ہوئی تھی",
+"lang": "ur",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 197
+},
+{
+"text": "whatsapp me if some animal has got into the store room",
+"lang": "en",
+"rule": {
+"event": "animal",
+"place": "store_room",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 198
+},
+{
+"text": "darwaza aadhe ghante se zyada khula rahe to whatsapp pe yaad karwana",
+"lang": "ro",
+"rule": {
+"event": "door_open",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": 1800,
+"more_than": null,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 199
+},
+{
+"text": "dukan band ho to store room me koi bhi jaye mujhe batao",
+"lang": "ro",
+"rule": {
+"event": "enter",
+"place": "store_room",
+"from": "closed",
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 200
+},
+{
+"text": "دروازہ تین منٹ سے زیادہ کھلا رہے تو مجھے فون کرنا",
+"lang": "ur",
+"rule": {
+"event": "door_open",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": 180,
+"more_than": null,
+"except": null,
+"notify": "call"
+},
+"card": 201
+},
+{
+"text": "seerhion pe barah se zyada log charh jayen to whatsapp karo",
+"lang": "ro",
+"rule": {
+"event": "crowd",
+"place": "stairs",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": 12,
+"except": null,
+"notify": "whatsapp"
+},
+"card": 202
+},
+{
+"text": "raat 9 k baad 4 se zyada bande jama na hon, hon to batana",
+"lang": "ro",
+"rule": {
+"event": "crowd",
+"place": null,
+"from": "21:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": 4,
+"except": null,
+"notify": null
+},
+"card": 203
+},
+{
+"text": "monday, after 12:30 at night, if a person spends more than three minutes in the shop tell me",
+"lang": "en",
+"rule": {
+"event": "loitering",
+"place": "shop",
+"from": "00:30",
+"to": "06:00",
+"day": "monday",
+"seconds": 180,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 204
+},
+{
+"text": "رات ساڑھے بارہ کے بعد گودام کا کیمرا کوئی بند یا الٹا کر دے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "camera_blocked",
+"place": "warehouse",
+"from": "00:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 205
+},
+{
+"text": "jumay ko gate pe aag lage to batana",
+"lang": "ro",
+"rule": {
+"event": "fire",
+"place": "gate",
+"from": null,
+"to": null,
+"day": "friday",
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 206
+},
+{
+"text": "parking me koi gari 20 second se zyada ruki rahe to batao",
+"lang": "ro",
+"rule": {
+"event": "vehicle",
+"place": "parking",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 20,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 207
+},
+{
+"text": "raat 11 k baad gali me kisi ki larai ho rahi ho to batana",
+"lang": "ro",
+"rule": {
+"event": "fight",
+"place": "street",
+"from": "23:00",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 208
+},
+{
+"text": "دن ایک بجے سے رات تین بجے تک گلی میں ایک سے زیادہ بندے ہوں تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "crowd",
+"place": "street",
+"from": "13:00",
+"to": "03:00",
+"day": null,
+"seconds": null,
+"more_than": 1,
+"except": null,
+"notify": null
+},
+"card": 209
+},
+{
+"text": "counter pe koi 5 mint se zyada khara rahe aur apna staff na ho to call karo",
+"lang": "ro",
+"rule": {
+"event": "loitering",
+"place": "counter",
+"from": null,
+"to": null,
+"day": null,
+"seconds": 300,
+"more_than": null,
+"except": "staff",
+"notify": "call"
+},
+"card": 210
+},
+{
+"text": "raat sarhe 10 k baad daftar me aag lage to batana",
+"lang": "ro",
+"rule": {
+"event": "fire",
+"place": "office",
+"from": "22:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 211
+},
+{
+"text": "who was the best employee this month",
+"lang": "en",
+"rule": {
+"event": "unsupported",
+"place": null,
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 212
+},
+{
+"text": "اسٹور روم میں کوئی گر پڑے تو بتانا",
+"lang": "ur",
+"rule": {
+"event": "fall",
+"place": "store_room",
+"from": null,
+"to": null,
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 213
+},
+{
+"text": "subah 9 bajay se pehle kisi ka chora hua bag nazar aye to batao",
+"lang": "ro",
+"rule": {
+"event": "bag_left",
+"place": null,
+"from": "00:00",
+"to": "09:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 214
+},
+{
+"text": "raat 1:30 k baad office ka darwaza khula mile to batana",
+"lang": "ro",
+"rule": {
+"event": "door_open",
+"place": "office",
+"from": "01:30",
+"to": "06:00",
+"day": null,
+"seconds": null,
+"more_than": null,
+"except": null,
+"notify": null
+},
+"card": 215
+}
+]
